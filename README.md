@@ -47,4 +47,5 @@ Everything lives in one cart (`petal_blaster.p8`), organized into:
 ## Credits
 
 Game design & code: **Sanvitha Vallem**
+
 Made with PICO-8.
