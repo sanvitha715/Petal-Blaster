@@ -1,0 +1,10 @@
+# PICO-8 backups and exports
+*.p8.png.bak
+backup/
+*.html
+*.js
+*.bin/
+
+# OS junk
+.DS_Store
+Thumbs.db
