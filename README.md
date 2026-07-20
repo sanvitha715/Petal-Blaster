@@ -4,7 +4,6 @@ A flappy-bird-style shoot-'em-up made in [PICO-8](https://www.lexaloffle.com/pic
 
 Pilot your ship through scrolling flower-covered walls, blast the cracked ones open, and fend off wave-riding enemies that shoot back — all while gravity constantly pulls you down.
 
-![Title screen](screenshots/title.png)
 
 ## How to Play
 
